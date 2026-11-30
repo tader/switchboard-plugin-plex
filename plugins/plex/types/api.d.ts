@@ -138,6 +138,8 @@ export interface TokenResult {
     credentials?: any;
 }
 export interface AuthMethod {
+  /** Browser approval with a user-entered device code or PIN. */
+  deviceVerification?: boolean;
     /** Unique within the service, e.g. "oauth", "device", "token". */
     id: string;
     name: string;
