@@ -119,6 +119,7 @@ export default function setup(ctx: PluginContext) {
 
   const code: AuthMethod = {
     id: 'link',
+    deviceVerification: true,
     name: 'Sign in with a code',
     description: 'Enter a code at plex.tv/link',
     fields: [serverField],
