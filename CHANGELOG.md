@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/tader/switchboard-plugin-plex/compare/v1.1.0...v1.2.0) (2026-12-26)
+
+
+### Features
+
+* pair Plex accounts and media servers with isolated network permissions ([#5](https://github.com/tader/switchboard-plugin-plex/issues/5)) ([28713f1](https://github.com/tader/switchboard-plugin-plex/commit/28713f173a1ea0cf15cb394f4a18653d2ed1eb0a))
+
 ## [1.1.0](https://github.com/tader/switchboard-plugin-plex/compare/v1.0.0...v1.1.0) (2026-10-09)
 
 
