@@ -6,19 +6,13 @@ Maintained independently from [Switchboard](https://github.com/tader/switchboard
 
 ## Installation
 
-Open **Plugins → Community** in Switchboard and install **Plex**. Alternatively use **Install from GitHub** with repository `tader/switchboard-plugin-plex` and path `plugins/plex`. Review the dependency preview and apply it.
+Open **Plugins → Community** in Switchboard and install **Plex**. Alternatively use **Install from GitHub** with repository `tader/switchboard-plugin-plex` and path `plugins/plex`. Review account and server access before approving installation.
 
-Dependencies: None. Missing external dependencies are resolved through the live community catalog; OAuth and API Keys are built into Switchboard.
-
-## Existing installations
-
-Install this repository before upgrading a Switchboard instance that bundles `plex`. The plugin ID, service IDs, authentication methods, settings and persistent data paths are preserved. Installed plugins replace the built-in copy. Existing connections and saved calls continue to work; keep the instance data directory and encryption key.
+Read [Connecting Plex](plugins/plex/docs/setup.md) for network permissions, pairing, automatic discovery and migrating existing connections. Back up your instance before upgrading. Each new connection gets its own client identifier. Migrated connections can retain the original installation identifier.
 
 ## Development
 
-Use Node.js 24 or newer. Run `npm ci` and `npm run check`. The plugin folder includes local type declarations, so development does not require a Switchboard checkout. Type imports are erased at runtime; shared helpers are provided by `ctx.require()` and the manifest declares compatible versions.
-
-Keep `plugin.json` and `package.json` versions in sync. Commit version changes before tagging a release; `gh release create` does not bump versions. Switchboard follows the branch, tag or commit selected during installation.
+Use Node.js 24 or newer. Run `npm ci`, `npm run check` and `npm test`. Run `SWITCHBOARD_CORE=../switchboard node scripts/upgrade.mjs` to rehearse all three sign-in methods, using local Git history, synthetic account and server tokens, and a temporary Switchboard database.
 
 ## Releases
 
