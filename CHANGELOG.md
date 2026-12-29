@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/tader/switchboard-plugin-plex/compare/v1.2.0...v2.0.0) (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* restore the classic plugin implementation for the pre-isolation runtime ([#7](https://github.com/tader/switchboard-plugin-plex/issues/7))
+
+### Features
+
+* restore the classic plugin implementation for the pre-isolation runtime ([#7](https://github.com/tader/switchboard-plugin-plex/issues/7)) ([2e08f02](https://github.com/tader/switchboard-plugin-plex/commit/2e08f025b546e990d6e91106d1e8d07b0e3672c9))
+
 ## [1.2.0](https://github.com/tader/switchboard-plugin-plex/compare/v1.1.0...v1.2.0) (2026-12-26)
 
 
